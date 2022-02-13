@@ -22,6 +22,6 @@ https://<b>username:token@</b>github.com/username/repo<i>.git</i>
 ## Generating script step by step
 
 1. Run the main **config.exe** / **config.cpp**
-2. Choose the first option
+2. Choose the option 1
 3. Give https links to repositories 
 4. Name the script
