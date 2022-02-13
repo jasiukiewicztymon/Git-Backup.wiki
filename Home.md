@@ -1,1 +1,1 @@
-Welcome to the Git-backups wiki!
+Welcome to the Git BackUps wiki!
