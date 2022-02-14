@@ -1,6 +1,6 @@
 # Why Git BackUp?
 
-Git BackUp is a easy in use and is an Open Source project. It can be use to automatlicaly download every files from a repository to local files or upload your projects to a Git repository.
+Git BackUp is a easy in use and is an Open Source project. It can be use to automatically download every files from a repository to local files or upload your projects to a Git repository.
 
 ## Do to list
 
